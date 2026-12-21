@@ -2,13 +2,11 @@
 
 # Inkline Studio
 
-### Autonomous Stickman YouTube Video Engine
-
-**8–12 minute 1080p YouTube episodes — script, storyboard, voiceover, Vision-QA'd thumbnail and MP4 — on autopilot.**
+### Finished 8–12 minute stickman YouTube videos for $149. Or run the same engine yourself for $399.
 
 [![Live Site](https://img.shields.io/badge/Live%20Site-inkline--studio.vercel.app-FACC15?style=for-the-badge&labelColor=0b1020)](https://inkline-studio.vercel.app)
 [![Demo Reel](https://img.shields.io/badge/Watch-70s%20Demo%20Reel-38BDF8?style=for-the-badge&labelColor=0b1020)](https://inkline-studio.vercel.app/#demo)
-[![Drive Showcase](https://img.shields.io/badge/Full%20Episodes-Google%20Drive%20Showcase-34D399?style=for-the-badge&labelColor=0b1020)](https://drive.google.com/drive/folders/14dgSePDcfrvh-a4CMRQEFHlpK4x0GMTm)
+[![Drive Showcase](https://img.shields.io/badge/Full%20Episodes-Google%20Drive-34D399?style=for-the-badge&labelColor=0b1020)](https://drive.google.com/drive/folders/14dgSePDcfrvh-a4CMRQEFHlpK4x0GMTm)
 [![Product Deck](https://img.shields.io/badge/Deck-PDF-F87171?style=for-the-badge&labelColor=0b1020)](https://inkline-studio.vercel.app/assets/Inkline-Studio-Product-Deck.pdf)
 
 </div>
@@ -17,65 +15,68 @@
 
 ---
 
-## What is Inkline Studio?
+## What you get
 
-Inkline Studio is a production pipeline for faceless stickman YouTube channels. It turns a topic into a complete, upload-ready episode: script, scene-by-scene storyboard, local neural voiceover, synced captions, a Vision-QA'd billboard thumbnail set, SEO packaging and a **1080p H.264 MP4** — consistently, in roughly 20 minutes per episode.
+Hiring an editor costs $250 to $400 per video and takes days. Inkline Studio turns a topic into a ready-to-upload 1080p stickman episode: script, voiceover, captions, title, description, tags, and a thumbnail that still reads at phone size.
 
-> **This repository is a showcase only.** It contains screenshots, links and pricing — no source code. Source is distributed exclusively under a Commercial License.
+**18 episodes shipped so far** across two channels: Psychology & Self-Improvement, and US Retirement Finance 55+.
+
+- Watch the 70-second reel: https://inkline-studio.vercel.app/#demo
+- Full 1080p episodes on Google Drive: https://drive.google.com/drive/folders/14dgSePDcfrvh-a4CMRQEFHlpK4x0GMTm
+- Read how the pipeline works: https://dev.to/pvbang/how-i-built-an-autonomous-stickman-youtube-engine-and-made-a-vision-llm-judge-thumbnails-at-168px-2hh9
+
+> This repository is a showcase only. It has screenshots, links and pricing, and no source code. The source is sold under a commercial license.
 
 ---
 
-## Measured numbers (not marketing estimates)
+## How it works
+
+1. **Script.** An LLM writes the 8–12 minute narration, chapters and scene beats from your topic.
+2. **Scene review.** Each review round renders real frames, audits the pixels, and sends precise fixes back until the scene is clean.
+3. **Visuals.** 70 scene layouts, 8 visual skins, 60 widgets and 22 diagrams. Empty fields stay hidden; nothing is padded with filler text.
+4. **Voice and captions.** Local Kokoro voiceover plus word-timed captions and a synced SRT. No per-video voice API bill.
+5. **Thumbnail check.** Covers are rendered at 168px and 120px with the real duration badge, reviewed by a Vision model, and checked against fixed rules (6 words max, 88px headline floor, numbers must exist in the script).
+6. **Export gate.** A blocking defect stops the MP4. A review round that makes the video worse gets rolled back automatically.
+7. **Delivery.** 1080p H.264 CRF 18, BT.709, audio at -16 LUFS, AAC 192k.
+
+---
+
+## Proof in numbers
 
 | Metric | Value | How it was measured |
 |---|---|---|
-| Automated tests passing | **846** tests · 147 suites · 0 failures | full test suite on the production codebase |
-| Verified visual matrix frames | **9,674** frames · 0 crashes · 0 critical defects | `verify:full-matrix` across layouts, widgets, thumbnails and environments |
-| Animated scene layouts | **70** active archetypes (+ 8 `custom_stage_grid` presets) | capability registry driving the prompt catalog |
-| Mobile-billboard thumbnail layouts | **28** | thumbnail template manifest |
-| Complete episodes produced end-to-end | **18** (8 Psychology · 10 US Retirement Finance 55+) | exported 1080p episodes in the library |
-| Packaging health | 17/18 projects `Packaging OK` · 100/100 thumbnail score on all 18 | built-in packaging health audit |
-
----
-
-## What the pipeline does
-
-```
-Topic → Script → Render-aware review loop → Deterministic visuals → Local TTS + SRT → Cover QA (Vision LLM) → Fail-loud export gate → 1080p MP4
-```
-
-- **LLM decides content; code enforces contracts.** A director LLM authors the script and scenes; a render-aware review loop returns precise field patches until the render is clean (capped convergence, best-checkpoint rollback).
-- **Deterministic staging after voiceover.** 70 active layouts, 8 visual skins, 60 widgets, 22 diagrams, 16:9 and 9:16 canvases. Empty template fields hide blocks instead of inventing content.
-- **Local neural voiceover.** Kokoro TTS runs locally — no per-video voice API bills. Word-timed captions, viseme track and a synced SRT are generated automatically.
-- **Packaging AI Engine.** A YouTube Feed Simulator renders the real 168px mobile feed and 120px studio sidebar with the true duration badge. A Vision LLM critic scores every cover, auto-repairs defects and pairs each cover with a title as distinct A/B hypotheses.
-- **Fail-loud export gate.** Blocking defects stop the MP4 instead of shipping a broken video. Audio is mastered to −16 LUFS, H.264 CRF 18, BT.709, AAC 192k.
-- **Resilient LLM routing.** 6 provider kinds (Gemini, OpenRouter, OpenCode, 9Router, Ollama, OpenAI-compatible) with fallback combos, cooldowns, SSRF validation and streaming circuit breakers.
+| Automated tests passing | **846** tests, 147 suites, 0 failures | full test suite on the production codebase |
+| Verified matrix frames | **9,674** frames, 0 crashes, 0 critical defects | `verify:full-matrix` across layouts, widgets, thumbnails and environments |
+| Scene layouts | **70** active layouts | capability registry used in the prompt catalog |
+| Thumbnail templates | **28** mobile-billboard layouts | thumbnail template manifest |
+| Complete episodes | **18** (8 Psychology, 10 US Retirement Finance 55+) | exported 1080p episodes in the library |
+| Packaging health | 17/18 projects `Packaging OK`, 100/100 thumbnail score on all 18 | built-in packaging health audit |
 
 ---
 
 ## Screenshots
 
-### Saved Projects — 18 episodes, packaging health & YouTube publish tracking
+### Saved Projects: 18 episodes, packaging health and YouTube publish status
 
 ![Saved projects grid](assets/01-projects-grid.jpg)
 
-### Animation Studio — scene inspector, layout variants, voice and timeline
+### Animation Studio: scene inspector, layout variants, voice and timeline
 
 ![Animation Studio](assets/02-studio-editor.jpg)
 
-### Packaging Upgrade — YouTube Feed Simulator at 168px / 120px + health scores
+### Packaging panel: feed simulator at 168px and 120px plus health scores
 
 ![Packaging upgrade panel](assets/03-before-after-packaging.jpg)
 
-### Billboard Thumbnail Gallery — 12 of 28 mobile-billboard layouts, two niches
+### Thumbnail gallery: 12 of the 28 layouts, two niches
 
 ![Thumbnail contact sheet](assets/04-thumbnails-contact-sheet.jpg)
 
 ---
 
-## Real portfolio — 18 complete episodes
+## Real portfolio: 18 complete episodes
 
-| Psychology & Self-Improvement (`MindSketch Psychology`) | US Retirement Finance 55+ (`Golden Years Blueprint`) |
+| Psychology & Self-Improvement (MindSketch Psychology) | US Retirement Finance 55+ (Golden Years Blueprint) |
 |---|---|
 | Why One Small Ask Makes People Trust You More | One Wrong Beneficiary Box Costs Kids $80,000 |
 | Why One-Word Replies Trigger Overthinking | Why Waiting 8 Years Changes Your Social Security Check |
@@ -88,51 +89,50 @@ Topic → Script → Render-aware review loop → Deterministic visuals → Loca
 | | Why a Familiar Voice Can Cost You $50K |
 | | Why the 4% Rule Breaks If You Retire at the Top |
 
-▶ **Watch full episodes:** [Google Drive showcase](https://drive.google.com/drive/folders/14dgSePDcfrvh-a4CMRQEFHlpK4x0GMTm)
+Watch full episodes: [Google Drive showcase](https://drive.google.com/drive/folders/14dgSePDcfrvh-a4CMRQEFHlpK4x0GMTm)
 
 ---
 
 ## Pricing
 
-### Done-For-You Videos
+### Done-for-you videos
 
 | Package | Price | Per video | What you get |
 |---|---|---|---|
-| Single Video | **$149** | $149 | 8–10 min 1080p episode · SRT · title/description/tags · Vision-QA'd thumbnail |
-| Creator Pack | **$499** | $125 | 4 episodes · consistent archetype & cast |
-| Channel Pack | **$899** | $112 | 8 episodes · priority queue |
-| 10-Video Starter Bundle | **$999** | $100 | Launch a brand-new faceless channel with 10 ready episodes |
+| Single Video | **$149** | $149 | 8–10 min 1080p episode, SRT, title/description/tags, tested thumbnail |
+| Creator Pack | **$499** | $125 | 4 episodes with the same channel look and cast |
+| Channel Pack | **$899** | $112 | 8 episodes, priority queue |
+| 10-Video Starter Bundle | **$999** | $100 | Launch a new faceless channel with 10 ready episodes |
 
-### Self-Hosted License
+### Self-hosted license
 
 | License | Price | Includes |
 |---|---|---|
-| Commercial License — Early Bird | **$399** | Full self-hosted source license, commercial use, 1-on-1 setup call |
-| Commercial License — Standard | **$599** | Same, after early-bird batch |
+| Commercial License, Early Bird | **$399** | Self-hosted source license, commercial use, 1-on-1 setup call |
+| Commercial License, Standard | **$599** | Same, after the early-bird batch |
 | Agency White-Label + Setup | **$1,200+** | White-label deployment, channel tuning, priority support |
 
-**Instant checkout via PayPal (USD):**
-- [Single video — $149](https://paypal.me/pvbang001/149USD) · [Creator pack 4 videos — $499](https://paypal.me/pvbang001/499USD) · [Channel pack 8 videos — $899](https://paypal.me/pvbang001/899USD) · [Starter bundle 10 videos — $999](https://paypal.me/pvbang001/999USD)
-- [Commercial license (early bird) — $399](https://paypal.me/pvbang001/399USD) · [Agency white-label deposit — $1,200](https://paypal.me/pvbang001/1200USD)
+**Checkout links**
 
-After paying, email your receipt + niche/topic to phanvanbang.dev@gmail.com — we reply within 1 business day. Prefer an invoice? Wise, Payoneer or bank transfer are also accepted. Source code is delivered after payment is confirmed.
+- Card or PayPal via Payhip: [Single video $149](https://payhip.com/b/kPQNp) · [Commercial license $399](https://payhip.com/b/qlMmE)
+- Gumroad: [Single video $149](https://bangdev.gumroad.com/l/done-for-you-stickman-video) · [Commercial license $399](https://bangdev.gumroad.com/l/inkline-studio-license)
+- Instant PayPal: [Single $149](https://paypal.me/pvbang001/149USD) · [Creator $499](https://paypal.me/pvbang001/499USD) · [Channel $899](https://paypal.me/pvbang001/899USD) · [Starter $999](https://paypal.me/pvbang001/999USD) · [License $399](https://paypal.me/pvbang001/399USD) · [Agency deposit $1,200](https://paypal.me/pvbang001/1200USD)
 
----
-
-## Links
-
-- 🌐 **Landing page:** https://inkline-studio.vercel.app
-- 🎬 **Demo reel (70s):** https://inkline-studio.vercel.app/#demo
-- 📁 **Google Drive showcase (full episodes + thumbnails):** https://drive.google.com/drive/folders/14dgSePDcfrvh-a4CMRQEFHlpK4x0GMTm
-- 📄 **Product deck (PDF):** https://inkline-studio.vercel.app/assets/Inkline-Studio-Product-Deck.pdf
-- ✉️ **Contact:** phanvanbang.dev@gmail.com
+After paying, email your receipt and topic to **phanvanbang.dev@gmail.com** and I reply within one business day. Prefer an invoice? Wise, Payoneer and bank transfer are available. Source code is sent only after payment is confirmed.
 
 ---
+
+## Who built this
+
+I'm Phan Van Bang, an AI engineer in Vietnam. I've spent three years building production AI systems: multi-agent orchestration, RAG pipelines, voice AI and video automation. Inkline Studio is my own engine, built and used to ship every episode above.
+
+- GitHub: https://github.com/pvbang
+- CV: https://pvbang.github.io/cv
+- LinkedIn: https://www.linkedin.com/in/pvbang
+- Email: phanvanbang.dev@gmail.com
 
 <div align="center">
 
-**Want a sample episode for your niche?** Email [phanvanbang.dev@gmail.com](mailto:phanvanbang.dev@gmail.com?subject=Inkline%20Studio%20—%20Sample%20Episode) — reply within 1 business day.
-
-<sub>© 2026 Inkline Studio. All figures quoted on this page are measured from the production codebase. This repository contains no product source code.</sub>
+<sub>© 2026 Inkline Studio. Every number on this page is measured from the production codebase. This repository contains no product source code.</sub>
 
 </div>
