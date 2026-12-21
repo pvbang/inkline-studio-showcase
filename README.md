@@ -111,7 +111,11 @@ Topic → Script → Render-aware review loop → Deterministic visuals → Loca
 | Commercial License — Standard | **$599** | Same, after early-bird batch |
 | Agency White-Label + Setup | **$1,200+** | White-label deployment, channel tuning, priority support |
 
-Payments via Wise, PayPal, Payoneer or bank transfer — invoice provided. Source code is delivered after payment is confirmed.
+**Instant checkout via PayPal (USD):**
+- [Single video — $149](https://paypal.me/pvbang001/149USD) · [Creator pack 4 videos — $499](https://paypal.me/pvbang001/499USD) · [Channel pack 8 videos — $899](https://paypal.me/pvbang001/899USD) · [Starter bundle 10 videos — $999](https://paypal.me/pvbang001/999USD)
+- [Commercial license (early bird) — $399](https://paypal.me/pvbang001/399USD) · [Agency white-label deposit — $1,200](https://paypal.me/pvbang001/1200USD)
+
+After paying, email your receipt + niche/topic to phanvanbang.dev@gmail.com — we reply within 1 business day. Prefer an invoice? Wise, Payoneer or bank transfer are also accepted. Source code is delivered after payment is confirmed.
 
 ---
 
