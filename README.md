@@ -5,13 +5,21 @@
 ### Finished 8–12 minute stickman YouTube videos for $149. Or run the same engine yourself for $399.
 
 [![Live Site](https://img.shields.io/badge/Live%20Site-inkline--studio.vercel.app-FACC15?style=for-the-badge&labelColor=0b1020)](https://inkline-studio.vercel.app)
+[![2-Min Walkthrough](https://img.shields.io/badge/Watch-2--Min%20App%20Walkthrough-FACC15?style=for-the-badge&labelColor=0b1020)](https://inkline-studio.vercel.app/#walkthrough)
 [![Demo Reel](https://img.shields.io/badge/Watch-70s%20Demo%20Reel-38BDF8?style=for-the-badge&labelColor=0b1020)](https://inkline-studio.vercel.app/#demo)
 [![Drive Showcase](https://img.shields.io/badge/Full%20Episodes-Google%20Drive-34D399?style=for-the-badge&labelColor=0b1020)](https://drive.google.com/drive/folders/14dgSePDcfrvh-a4CMRQEFHlpK4x0GMTm)
 [![Product Deck](https://img.shields.io/badge/Deck-PDF-F87171?style=for-the-badge&labelColor=0b1020)](https://inkline-studio.vercel.app/assets/Inkline-Studio-Product-Deck.pdf)
 
 </div>
 
-![Inkline Studio demo reel cover](assets/reel-poster.jpg)
+## Watch the 2-minute live app walkthrough
+
+[![Inkline Studio 2-minute live app walkthrough](assets/walkthrough-poster.jpg)](https://inkline-studio.vercel.app/#walkthrough)
+
+A real screen recording of the app in one take (2:08, captions burned in): Create → Animation Studio → Vision QA at 168px → export kit → pricing.
+
+- Watch on the landing page (chapter jumps + the 70s reel): https://inkline-studio.vercel.app/#walkthrough
+- Full-quality master on Google Drive: https://drive.google.com/file/d/1M61rZjJwT5kiMbQplPn_-tbPp-DZIT6z/view
 
 ---
 
@@ -21,6 +29,7 @@ Hiring an editor costs $250 to $400 per video and takes days. Inkline Studio tur
 
 **18 episodes shipped so far** across two channels: Psychology & Self-Improvement, and US Retirement Finance 55+.
 
+- Watch the 2-minute live app walkthrough: https://inkline-studio.vercel.app/#walkthrough
 - Watch the 70-second reel: https://inkline-studio.vercel.app/#demo
 - Full 1080p episodes on Google Drive: https://drive.google.com/drive/folders/14dgSePDcfrvh-a4CMRQEFHlpK4x0GMTm
 - Read how the pipeline works: https://dev.to/pvbang/how-i-built-an-autonomous-stickman-youtube-engine-and-made-a-vision-llm-judge-thumbnails-at-168px-2hh9
