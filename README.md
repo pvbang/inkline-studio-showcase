@@ -2,7 +2,7 @@
 
 # Inkline Studio
 
-### Finished 8–12 minute stickman YouTube videos for $149. Or run the same engine yourself for $399.
+### Finished 8–12 minute stickman YouTube videos from $29. Or run the same engine yourself for $249 (early bird).
 
 [![Live Site](https://img.shields.io/badge/Live%20Site-inkline--studio.vercel.app-FACC15?style=for-the-badge&labelColor=0b1020)](https://inkline-studio.vercel.app)
 [![2-Min Walkthrough](https://img.shields.io/badge/Watch-2--Min%20App%20Walkthrough-FACC15?style=for-the-badge&labelColor=0b1020)](https://inkline-studio.vercel.app/#walkthrough)
@@ -16,7 +16,7 @@
 
 [![Inkline Studio 2-minute live app walkthrough](assets/walkthrough-poster.jpg)](https://inkline-studio.vercel.app/#walkthrough)
 
-A real screen recording of the app in one take (2:08, captions burned in): Create → Animation Studio → Vision QA at 168px → export kit → pricing.
+A real screen recording of the app in one take (2:05, captions burned in): Create → Animation Studio → Vision QA at 168px → export kit → pricing.
 
 - Watch on the landing page (chapter jumps + the 70s reel): https://inkline-studio.vercel.app/#walkthrough
 - Full-quality master on Google Drive: https://drive.google.com/file/d/1M61rZjJwT5kiMbQplPn_-tbPp-DZIT6z/view
@@ -108,24 +108,24 @@ Watch full episodes: [Google Drive showcase](https://drive.google.com/drive/fold
 
 | Package | Price | Per video | What you get |
 |---|---|---|---|
-| Single Video | **$149** | $149 | 8–10 min 1080p episode, SRT, title/description/tags, tested thumbnail |
-| Creator Pack | **$499** | $125 | 4 episodes with the same channel look and cast |
-| Channel Pack | **$899** | $112 | 8 episodes, priority queue |
-| 10-Video Starter Bundle | **$999** | $100 | Launch a new faceless channel with 10 ready episodes |
+| Single Video | **$29** | $29 | 8–10 min 1080p episode, SRT, title/description/tags, tested thumbnail |
+| Creator Pack | **$99** | $25 | 4 episodes with the same channel look and cast |
+| Channel Pack | **$179** | $22 | 8 episodes, priority queue |
+| 10-Video Starter Bundle | **$199** | $20 | Launch a new faceless channel with 10 ready episodes |
 
 ### Self-hosted license
 
 | License | Price | Includes |
 |---|---|---|
-| Commercial License, Early Bird | **$399** | Self-hosted source license, commercial use, 1-on-1 setup call |
-| Commercial License, Standard | **$599** | Same, after the early-bird batch |
-| Agency White-Label + Setup | **$1,200+** | White-label deployment, channel tuning, priority support |
+| Commercial License, Early Bird | **$249** | Self-hosted source license, commercial use, 1-on-1 setup call |
+| Commercial License, Standard | **$349** | Same, after the early-bird batch |
+| Agency White-Label + Setup | **$699+** | White-label deployment, channel tuning, priority support |
 
 **Checkout links**
 
-- Card or PayPal via Payhip: [Single video $149](https://payhip.com/b/kPQNp) · [Commercial license $399](https://payhip.com/b/qlMmE)
-- Gumroad: [Single video $149](https://bangdev.gumroad.com/l/done-for-you-stickman-video) · [Commercial license $399](https://bangdev.gumroad.com/l/inkline-studio-license)
-- Instant PayPal: [Single $149](https://paypal.me/pvbang001/149USD) · [Creator $499](https://paypal.me/pvbang001/499USD) · [Channel $899](https://paypal.me/pvbang001/899USD) · [Starter $999](https://paypal.me/pvbang001/999USD) · [License $399](https://paypal.me/pvbang001/399USD) · [Agency deposit $1,200](https://paypal.me/pvbang001/1200USD)
+- Card or PayPal via Payhip: [Single video $29](https://payhip.com/b/kPQNp) · [Commercial license $249](https://payhip.com/b/qlMmE)
+- Gumroad: [Single video $29](https://bangdev.gumroad.com/l/done-for-you-stickman-video) · [Commercial license $249](https://bangdev.gumroad.com/l/inkline-studio-license)
+- Instant PayPal: [Single $29](https://paypal.me/pvbang001/29USD) · [Creator $99](https://paypal.me/pvbang001/99USD) · [Channel $179](https://paypal.me/pvbang001/179USD) · [Starter $199](https://paypal.me/pvbang001/199USD) · [License $249](https://paypal.me/pvbang001/249USD) · [Agency deposit $699](https://paypal.me/pvbang001/699USD)
 
 After paying, email your receipt and topic to **phanvanbang.dev@gmail.com** and I reply within one business day. Prefer an invoice? Wise, Payoneer and bank transfer are available. Source code is sent only after payment is confirmed.
 
